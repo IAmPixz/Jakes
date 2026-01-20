@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joni's Jempting Jakes | Homemade Cakes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff8f3;
+      color: #3a2a2a;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #f6c1cc, #f9e2d2);
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    nav {
+      margin-top: 25px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #3a2a2a;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .about {
+      text-align: center;
+    }
+
+    .about h2,
+    .menu h2,
+    .contact h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    .menu-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-weight: 600;
+      color: #c24d5a;
+    }
+
+    .contact {
+      text-align: center;
+      background: #fce9e3;
+      border-radius: 20px;
+    }
+
+    .contact p {
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 30px;
+      background: #c24d5a;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #f6c1cc;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Joni's Jempting Jakes</h1>
+    <p>Homemade Cakes Made With Love 💕</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      Sweet Cravings is a home-based cake business run with passion and love.
+      Every cake is freshly baked using quality ingredients to make your
+      celebrations extra special.
+    </p>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>Our Cakes</h2>
+    <div class="menu-items">
+      <div class="card">
+        <h3>Chocolate Truffle Cake</h3>
+        <p>Rich chocolate layers with creamy ganache.</p>
+        <p class="price">₹600 / kg</p>
+      </div>
+      <div class="card">
+        <h3>Vanilla Cream Cake</h3>
+        <p>Soft vanilla sponge with smooth cream frosting.</p>
+        <p class="price">₹500 / kg</p>
+      </div>
+      <div class="card">
+        <h3>Red Velvet Cake</h3>
+        <p>Classic red velvet with cream cheese frosting.</p>
+        <p class="price">₹750 / kg</p>
+      </div>
+      <div class="card">
+        <h3>Custom Designer Cake</h3>
+        <p>Perfect for birthdays, weddings & events.</p>
+        <p class="price">Price on request</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Order Now</h2>
+    <p>📍 Home-based bakery</p>
+    <p>📞 Call / WhatsApp: +91 XXXXX XXXXX</p>
+    <p>📸 Instagram: @sweetcravings</p>
+    <a class="btn" href="https://wa.me/91XXXXXXXXXX">Order on WhatsApp</a>
+  </section>
+
+  <footer>
+    <p>© 2026 Joni's Jempting Jakes | Baked with ❤️</p>
+  </footer>
+
+</body>
+</html>
